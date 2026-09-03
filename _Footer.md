@@ -1,0 +1,1 @@
+©2026 snolde [☕/snolde](https://ko-fi.com/snolde)
